@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "designation": "Frontend Developer",
+    "location": "Chennai",
+    "email": "john@example.com",
+    "isAvailable": true
+  },
+  {
+    "id": 2,
+    "name": "Sarah Wilson",
+    "designation": "UI/UX Designer",
+    "location": "Bangalore",
+    "email": "sarah@example.com",
+    "isAvailable": true
+  },
+  {
+    "id": 3,
+    "name": "David Johnson",
+    "designation": "Backend Developer",
+    "location": "Hyderabad",
+    "email": "david@example.com",
+    "isAvailable": false
+  }
+]
