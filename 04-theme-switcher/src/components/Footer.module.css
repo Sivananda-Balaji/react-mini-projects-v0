@@ -1,0 +1,14 @@
+.footerComponent {
+  margin-top: auto;
+  padding: 1rem;
+}
+
+.footerLight {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+.footerDark {
+  background-color: #1f2937;
+  color: #d1d5db;
+}

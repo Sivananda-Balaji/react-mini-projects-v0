@@ -1,0 +1,27 @@
+.contentComponent {
+  padding: 1rem;
+}
+
+.contentLight {
+  background-color: #ffffff;
+}
+
+.contentLight h3 {
+  color: #111827;
+}
+
+.contentLight p {
+  color: #4b5563;
+}
+
+.contentDark {
+  background-color: #121212;
+}
+
+.contentDark h3 {
+  color: #f9fafb;
+}
+
+.contentDark p {
+  color: #d1d5db;
+}
