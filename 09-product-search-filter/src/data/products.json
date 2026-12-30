@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 1200
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 3500
+  },
+  {
+    "id": 3,
+    "name": "Wireless Keyboard",
+    "category": "Electronics",
+    "price": 2200
+  },
+  {
+    "id": 4,
+    "name": "USB Mouse",
+    "category": "Electronics",
+    "price": 600
+  },
+  {
+    "id": 5,
+    "name": "Wireless Headphones",
+    "category": "Audio",
+    "price": 4500
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "price": 2500
+  },
+  {
+    "id": 7,
+    "name": "Wired Earphones",
+    "category": "Audio",
+    "price": 800
+  },
+  {
+    "id": 8,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 1500
+  },
+  {
+    "id": 9,
+    "name": "Laptop Bag",
+    "category": "Accessories",
+    "price": 1800
+  },
+  {
+    "id": 10,
+    "name": "USB Cable",
+    "category": "Accessories",
+    "price": 400
+  }
+]
